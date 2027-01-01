@@ -1,2 +1,5 @@
-# ai-venture-atlas
-AI Venture Atlas — evidence-first AI business case studies and daily research.
+# AI Venture Atlas
+
+A static, evidence-first Chinese-language AI business case library. No API key, tracking, copied videos, external runtime library, or paid hosting requirement. Open index.html locally, or deploy the repository root with GitHub Pages. `cases.js` is the public dataset; daily runs update it only after checking links, deduplicating by product/source, and separating verified revenue, founder-reported results and unresolved leads. `cases.json` is the equivalent machine-readable dataset.
+
+Daily editorial rules: use legal public Bilibili and YouTube discovery; official creator/product and payment or competition evidence wherever available; paraphrase rather than republishing media; record date, business model, reported revenue or profit and period, known costs, acquisition, risks, and an actionable replication judgment. Unknowns remain unknown; do not fabricate results. A = payment/organizer verification; B = first-person report, not audited. Queue = unverified lead. Cases are not guaranteed investment returns.
