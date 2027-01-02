@@ -1,5 +1,5 @@
 window.ATLAS_DATA = {
-  "lastChecked": "2027-01-01",
+  "lastChecked": "2027-01-02",
   "cases": [
     {
       "id": "jiggicons",
@@ -236,29 +236,118 @@ window.ATLAS_DATA = {
         ]
       ],
       "added": "2027-01-01"
+    },
+    {
+      "id": "chartdb",
+      "name": "ChartDB",
+      "category": "Web 服务",
+      "grade": "B",
+      "fit": "中",
+      "number": "约 $9,000",
+      "period": "月经常性营收 MRR（2026-02-26 创始人访谈）",
+      "other": "访谈另称接近 $9,400；上线开源版约16个月，累计约25万开发者使用；非付费客户数",
+      "model": "开源数据库关系图工具免费自托管，云端托管和高级功能收费；开发过程使用AI编码工具，产品亦提供AI助手。",
+      "risk": "依赖联合创始团队、开源社区及云服务。访谈列出编码工具$200/月、合规$500/月、AI订阅与API约$70/月、AWS $600/月等；未披露完整净利润。",
+      "action": "借鉴低门槛的可视化演示、开源验证核心痛点，再对高价值功能收费；不照搬数据库工具，也不预付云服务。",
+      "links": [
+        [
+          "B站 · 中文线索",
+          "https://www.bilibili.com/video/BV1a5Kg6NEot/"
+        ],
+        [
+          "YouTube · 创始人访谈",
+          "https://www.youtube.com/watch?v=7vz6b_Ohdl0"
+        ],
+        [
+          "访谈原文",
+          "https://www.starterstory.com/fishner"
+        ],
+        [
+          "产品和价格",
+          "https://chartdb.io/pricing"
+        ]
+      ],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "supergrow",
+      "name": "Supergrow",
+      "category": "Web 服务",
+      "grade": "B",
+      "fit": "低",
+      "number": "$230,000",
+      "period": "年度经常性营收 ARR（2025-04-21 创始人自报）",
+      "other": "2025-09-10访谈：月经常性收入逾$19,000，800+经常性客户；早期3天买断活动收入$65,000，非净利",
+      "model": "AI辅助LinkedIn内容创作；先借助买断活动获取现金和早期反馈，随后转订阅。",
+      "risk": "依赖联合创始人、分发渠道和人工客服；访谈称营销及联盟支出约$3,000、外包逾$1,000，利润率自报60–70%，无独立审计。",
+      "action": "可借鉴早期低摩擦试用、用户反馈及有边界的一次买断；持续推理和人工支持的产品不适合零新增投入。",
+      "links": [
+        [
+          "YouTube · 创始人访谈",
+          "https://www.youtube.com/watch?v=BNr1JOQdSN0"
+        ],
+        [
+          "创始人原文",
+          "https://blog.devenbhooshan.in/from-zero-to-250k-arr-the-indie-hackers-playbook"
+        ],
+        [
+          "访谈原文",
+          "https://www.starterstory.com/stories/how-i-made-65k-in-3-days"
+        ],
+        [
+          "产品",
+          "https://www.supergrow.ai/"
+        ]
+      ],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "launchfast",
+      "name": "Launch Fast",
+      "category": "Web 服务",
+      "grade": "B",
+      "fit": "低",
+      "number": ">$20,000",
+      "period": "约90天达到的MRR（2026-01-05 创始人访谈）",
+      "other": "访谈标题为$25,000 MRR，正文自报逾$20,000；早期合作客户$50/月、一般客户$199/月（历史）",
+      "model": "用Cursor开发亚马逊私牌卖家的选品与利润分析工具，初期通过已有卖家培训机构分发。",
+      "risk": "创始人有电商行业经验和合作伙伴现成客群；采访提及AI编码、数据聚合与云服务，实际全部成本、分成及净利润未证实。",
+      "action": "验证渠道是否已经存在真实付费用户，先聚焦一个可离线交付的功能；不复制平台数据、依赖付费抓取或假定可以获得同等合作。",
+      "links": [
+        [
+          "YouTube · 创始人访谈",
+          "https://www.youtube.com/watch?v=FCGpgPZqmkY"
+        ],
+        [
+          "访谈原文",
+          "https://www.starterstory.com/hassam"
+        ],
+        [
+          "产品官方文档",
+          "https://docs.launchfastlegacyx.com/start/what-launch-fast-does"
+        ],
+        [
+          "创始人官网",
+          "https://www.hasaamb.com/"
+        ]
+      ],
+      "added": "2027-01-02"
     }
   ],
   "queue": [
-    {
-      "name": "Supergrow",
-      "source": "YouTube",
-      "url": "https://www.youtube.com/watch?v=ryEPcTOWTuQ",
-      "claim": "标题称年收入23万美元、800付费客户",
-      "status": "第三方讲解；需创始人原始财务证据"
-    },
-    {
-      "name": "ChartDB",
-      "source": "B站",
-      "url": "https://www.bilibili.com/video/BV1a5Kg6NEot/",
-      "claim": "视频简介称月经常性收入约9,400美元",
-      "status": "转述；需核实创始人及AI实际参与"
-    },
     {
       "name": "AutoManus",
       "source": "B站",
       "url": "https://www.bilibili.com/video/BV1gLykBEEQ3/",
       "claim": "本人称创业一年半无收入后融资",
       "status": "融资不等于收入，另行核对"
+    },
+    {
+      "name": "Rob Hallam 独立开发复盘",
+      "source": "B站",
+      "url": "https://www.bilibili.com/video/BV1EzrHBhENa/",
+      "claim": "中文转载称月收入约$13,000、450+付费用户",
+      "status": "收入、日期和AI参与尚未取得创始人原始证据，不计入已核案例"
     }
   ]
 };
